@@ -40,6 +40,7 @@ namespace storage
 			assert(m_item != NULL);
 			m_item->type = DT_row;
 			m_item->location = new_row;
+			m_item->next = NULL;
 			m_item->valid = true;
 			uint64_t idx_key = primary_key;
 			rc = the_index->index_insert(idx_key, m_item, 0);

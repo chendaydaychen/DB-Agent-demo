@@ -158,5 +158,8 @@ namespace storage
 		}
 
 		item = cur_node->items;
+		while (item != NULL && !item->valid) {
+			item = item->next;
+		}
 	}
 }

@@ -27,6 +27,8 @@ void txn_man::init(thread_t * h_thd, workload * h_wl, uint64_t thd_id) {
 	wr_cnt = 0;
 	lock_cnt = 0;
 	insert_cnt = 0;
+	for (int i = 0; i < MAX_ROW_PER_TXN; i++)
+		insert_items[i] = NULL;
 
 	accesses = (Access **) _mm_malloc(sizeof(Access *) * MAX_ROW_PER_TXN, 64);
 	for (int i = 0; i < MAX_ROW_PER_TXN; i++)
@@ -109,6 +111,11 @@ void txn_man::insert_row(row_t * row, table_t * table) {
 	insert_rows[insert_cnt++] = row;
 }
 
+void txn_man::track_insert_item(itemid_t * item) {
+	assert(insert_cnt > 0);
+	insert_items[insert_cnt - 1] = item;
+}
+
 RC txn_man::Read(const std::string &key, std::string &value_out, table_t * table) {
 	//index search
 	uint64_t primary_key = hash_key(key);
@@ -167,10 +174,12 @@ RC txn_man::Write(const std::string &key, const std::string &value, table_t * ta
 		itemid_t* m_item = (itemid_t*) mem_allocator.alloc(sizeof(itemid_t), 0);
 		m_item->type = DT_row;
 		m_item->location = new_row;
+		m_item->next = NULL;
 		m_item->valid = true;
 
 		rc = the_index->index_insert(primary_key, m_item, 0);
 		if (rc != RCOK) return Abort;
+		track_insert_item(m_item);
 
 		return RCOK;
 	}
@@ -218,10 +227,13 @@ void txn_man::cleanup(RC rc) {
 
 	if (rc == Abort) {
 		for (UInt32 i = 0; i < insert_cnt; i++) {
+			if (insert_items[i] != NULL)
+				insert_items[i]->valid = false;
 			row_t * row = insert_rows[i];
 			assert(g_part_alloc == false);
 			row->free_row();
 			mem_allocator.free(row, sizeof(row_t)); // 修复 sizeof(row)
+			insert_items[i] = NULL;
 		}
 	}
 

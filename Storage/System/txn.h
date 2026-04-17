@@ -83,6 +83,7 @@ namespace storage
 		void 			index_read(INDEX * index, idx_key_t key, int part_id, itemid_t *& item);
 		row_t * 		get_row(row_t * row, access_t type);
 		void 			insert_row(row_t * row, table_t * table);
+		void            track_insert_item(itemid_t * item);
 
 		static  uint64_t hash_key(const std::string &key) {
 			return hasher(key);
@@ -99,6 +100,7 @@ namespace storage
 		// insert rows
 		uint64_t 		insert_cnt;
 		row_t * 		insert_rows[MAX_ROW_PER_TXN];
+		itemid_t *      insert_items[MAX_ROW_PER_TXN];
 		txnid_t 		txn_id;
 		ts_t 			timestamp;
 
