@@ -1,0 +1,3 @@
+/mnt/c/Users/26648/Desktop/NEU/Agent/DB-Agent-demo/cmake-build-wsl/CMakeFiles/rundb.dir
+/mnt/c/Users/26648/Desktop/NEU/Agent/DB-Agent-demo/cmake-build-wsl/CMakeFiles/edit_cache.dir
+/mnt/c/Users/26648/Desktop/NEU/Agent/DB-Agent-demo/cmake-build-wsl/CMakeFiles/rebuild_cache.dir

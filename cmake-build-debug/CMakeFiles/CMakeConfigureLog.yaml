@@ -1,0 +1,641 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeDetermineSystem.cmake:205 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Linux - 3.10.0-1160.119.1.el7.x86_64 - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/gcc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /home/zwx/CLionProjects/DataAgent-demo/cmake-build-debug/CMakeFiles/3.31.4/CompilerIdC/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/g++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /home/zwx/CLionProjects/DataAgent-demo/cmake-build-debug/CMakeFiles/3.31.4/CompilerIdCXX/a.out
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/home/zwx/CLionProjects/DataAgent-demo/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-dbla0C"
+      binary: "/home/zwx/CLionProjects/DataAgent-demo/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-dbla0C"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/zwx/CLionProjects/DataAgent-demo/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-dbla0C'
+        
+        Run Build Command(s): /home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/ninja/linux/x64/ninja -v cmTC_7cdfb
+        [1/2] /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/gcc   -fdiagnostics-color=always   -v -o CMakeFiles/cmTC_7cdfb.dir/CMakeCCompilerABI.c.o -c /home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/gcc
+        Target: x86_64-pc-linux-gnu
+        Configured with: ./configure CFLAGS='-fstack-protector-strong -Wl,-z,noexecstack -Wl,-z,relro,-z,now' --prefix=/data/autobuild/gcc10.3/gcc --with-gmp=/data/autobuild/gcc10.3/gmp --with-mpfr=/data/autobuild/gcc10.3/mpfr --with-mpc=/data/autobuild/gcc10.3/mpc --with-isl=/data/autobuild/gcc10.3/isl --disable-multilib --enable-languages=c,c++ --without-zstd
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 10.3.0 (GCC) 
+        COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '-v' '-o' 'CMakeFiles/cmTC_7cdfb.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64'
+         /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/cc1 -quiet -v -iprefix /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/ /home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeCCompilerABI.c -quiet -dumpbase CMakeCCompilerABI.c -mtune=generic -march=x86-64 -auxbase-strip CMakeFiles/cmTC_7cdfb.dir/CMakeCCompilerABI.c.o -version -fdiagnostics-color=always -o /tmp/ccgatR2H.s
+        GNU C17 (GCC) version 10.3.0 (x86_64-pc-linux-gnu)
+        	compiled by GNU C version 10.3.0, GMP version 6.1.0, MPFR version 3.1.4, MPC version 1.0.3, isl version isl-0.18-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../x86_64-pc-linux-gnu/include"
+        ignoring duplicate directory "/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/10.3.0/include"
+        ignoring duplicate directory "/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/10.3.0/include-fixed"
+        ignoring nonexistent directory "/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../x86_64-pc-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/include
+         /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/include-fixed
+         /usr/local/include
+         /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/../../include
+         /usr/include
+        End of search list.
+        GNU C17 (GCC) version 10.3.0 (x86_64-pc-linux-gnu)
+        	compiled by GNU C version 10.3.0, GMP version 6.1.0, MPFR version 3.1.4, MPC version 1.0.3, isl version isl-0.18-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        Compiler executable checksum: fb9e2894ed98f29690042a92ce3e673e
+        COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '-v' '-o' 'CMakeFiles/cmTC_7cdfb.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64'
+         as -v --64 -o CMakeFiles/cmTC_7cdfb.dir/CMakeCCompilerABI.c.o /tmp/ccgatR2H.s
+        GNU assembler version 2.27 (x86_64-redhat-linux) using BFD version version 2.27-44.base.el7_9.1
+        COMPILER_PATH=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/
+        LIBRARY_PATH=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '-v' '-o' 'CMakeFiles/cmTC_7cdfb.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64'
+        [2/2] : && /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/gcc  -v -Wl,-v CMakeFiles/cmTC_7cdfb.dir/CMakeCCompilerABI.c.o -o cmTC_7cdfb   && :
+        Using built-in specs.
+        COLLECT_GCC=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/gcc
+        COLLECT_LTO_WRAPPER=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/lto-wrapper
+        Target: x86_64-pc-linux-gnu
+        Configured with: ./configure CFLAGS='-fstack-protector-strong -Wl,-z,noexecstack -Wl,-z,relro,-z,now' --prefix=/data/autobuild/gcc10.3/gcc --with-gmp=/data/autobuild/gcc10.3/gmp --with-mpfr=/data/autobuild/gcc10.3/mpfr --with-mpc=/data/autobuild/gcc10.3/mpc --with-isl=/data/autobuild/gcc10.3/isl --disable-multilib --enable-languages=c,c++ --without-zstd
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 10.3.0 (GCC) 
+        COMPILER_PATH=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/
+        LIBRARY_PATH=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_7cdfb' '-mtune=generic' '-march=x86-64'
+         /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/collect2 -plugin /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/liblto_plugin.so -plugin-opt=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cc9IutPK.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_7cdfb /lib/../lib64/crt1.o /lib/../lib64/crti.o /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtbegin.o -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0 -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../.. -v CMakeFiles/cmTC_7cdfb.dir/CMakeCCompilerABI.c.o -lgcc --as-needed -lgcc_s --no-as-needed -lc -lgcc --as-needed -lgcc_s --no-as-needed /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtend.o /lib/../lib64/crtn.o
+        collect2 version 10.3.0
+        /usr/bin/ld -plugin /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/liblto_plugin.so -plugin-opt=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cc9IutPK.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_7cdfb /lib/../lib64/crt1.o /lib/../lib64/crti.o /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtbegin.o -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0 -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../.. -v CMakeFiles/cmTC_7cdfb.dir/CMakeCCompilerABI.c.o -lgcc --as-needed -lgcc_s --no-as-needed -lc -lgcc --as-needed -lgcc_s --no-as-needed /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtend.o /lib/../lib64/crtn.o
+        GNU ld version 2.27-44.base.el7_9.1
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_7cdfb' '-mtune=generic' '-march=x86-64'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:182 (message)"
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/include]
+          add: [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/include-fixed]
+          add: [/usr/local/include]
+          add: [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/../../include]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/include] ==> [/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib/gcc/x86_64-pc-linux-gnu/10.3.0/include]
+        collapse include dir [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/include-fixed] ==> [/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib/gcc/x86_64-pc-linux-gnu/10.3.0/include-fixed]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/../../include] ==> [/home/zwx/binarylibs-6/buildtools/gcc/gcc/include]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib/gcc/x86_64-pc-linux-gnu/10.3.0/include;/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib/gcc/x86_64-pc-linux-gnu/10.3.0/include-fixed;/usr/local/include;/home/zwx/binarylibs-6/buildtools/gcc/gcc/include;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
+        ignore line: [Change Dir: '/home/zwx/CLionProjects/DataAgent-demo/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-dbla0C']
+        ignore line: []
+        ignore line: [Run Build Command(s): /home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/ninja/linux/x64/ninja -v cmTC_7cdfb]
+        ignore line: [[1/2] /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/gcc   -fdiagnostics-color=always   -v -o CMakeFiles/cmTC_7cdfb.dir/CMakeCCompilerABI.c.o -c /home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/gcc]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ./configure CFLAGS='-fstack-protector-strong -Wl -z noexecstack -Wl -z relro -z now' --prefix=/data/autobuild/gcc10.3/gcc --with-gmp=/data/autobuild/gcc10.3/gmp --with-mpfr=/data/autobuild/gcc10.3/mpfr --with-mpc=/data/autobuild/gcc10.3/mpc --with-isl=/data/autobuild/gcc10.3/isl --disable-multilib --enable-languages=c c++ --without-zstd]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 10.3.0 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '-v' '-o' 'CMakeFiles/cmTC_7cdfb.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64']
+        ignore line: [ /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/cc1 -quiet -v -iprefix /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/ /home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeCCompilerABI.c -quiet -dumpbase CMakeCCompilerABI.c -mtune=generic -march=x86-64 -auxbase-strip CMakeFiles/cmTC_7cdfb.dir/CMakeCCompilerABI.c.o -version -fdiagnostics-color=always -o /tmp/ccgatR2H.s]
+        ignore line: [GNU C17 (GCC) version 10.3.0 (x86_64-pc-linux-gnu)]
+        ignore line: [	compiled by GNU C version 10.3.0  GMP version 6.1.0  MPFR version 3.1.4  MPC version 1.0.3  isl version isl-0.18-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [ignoring duplicate directory "/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/10.3.0/include"]
+        ignore line: [ignoring duplicate directory "/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/10.3.0/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/include]
+        ignore line: [ /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/include-fixed]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/../../include]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [GNU C17 (GCC) version 10.3.0 (x86_64-pc-linux-gnu)]
+        ignore line: [	compiled by GNU C version 10.3.0  GMP version 6.1.0  MPFR version 3.1.4  MPC version 1.0.3  isl version isl-0.18-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [Compiler executable checksum: fb9e2894ed98f29690042a92ce3e673e]
+        ignore line: [COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '-v' '-o' 'CMakeFiles/cmTC_7cdfb.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_7cdfb.dir/CMakeCCompilerABI.c.o /tmp/ccgatR2H.s]
+        ignore line: [GNU assembler version 2.27 (x86_64-redhat-linux) using BFD version version 2.27-44.base.el7_9.1]
+        ignore line: [COMPILER_PATH=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/]
+        ignore line: [LIBRARY_PATH=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '-v' '-o' 'CMakeFiles/cmTC_7cdfb.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64']
+        ignore line: [[2/2] : && /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/gcc  -v -Wl -v CMakeFiles/cmTC_7cdfb.dir/CMakeCCompilerABI.c.o -o cmTC_7cdfb   && :]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/gcc]
+        ignore line: [COLLECT_LTO_WRAPPER=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/lto-wrapper]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ./configure CFLAGS='-fstack-protector-strong -Wl -z noexecstack -Wl -z relro -z now' --prefix=/data/autobuild/gcc10.3/gcc --with-gmp=/data/autobuild/gcc10.3/gmp --with-mpfr=/data/autobuild/gcc10.3/mpfr --with-mpc=/data/autobuild/gcc10.3/mpc --with-isl=/data/autobuild/gcc10.3/isl --disable-multilib --enable-languages=c c++ --without-zstd]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 10.3.0 (GCC) ]
+        ignore line: [COMPILER_PATH=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/]
+        ignore line: [LIBRARY_PATH=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_7cdfb' '-mtune=generic' '-march=x86-64']
+        link line: [ /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/collect2 -plugin /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/liblto_plugin.so -plugin-opt=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cc9IutPK.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_7cdfb /lib/../lib64/crt1.o /lib/../lib64/crti.o /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtbegin.o -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0 -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../.. -v CMakeFiles/cmTC_7cdfb.dir/CMakeCCompilerABI.c.o -lgcc --as-needed -lgcc_s --no-as-needed -lc -lgcc --as-needed -lgcc_s --no-as-needed /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtend.o /lib/../lib64/crtn.o]
+          arg [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/cc9IutPK.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_7cdfb] ==> ignore
+          arg [/lib/../lib64/crt1.o] ==> obj [/lib/../lib64/crt1.o]
+          arg [/lib/../lib64/crti.o] ==> obj [/lib/../lib64/crti.o]
+          arg [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtbegin.o] ==> obj [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtbegin.o]
+          arg [-L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0] ==> dir [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0]
+          arg [-L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc] ==> dir [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc]
+          arg [-L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../lib64] ==> dir [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../lib64]
+          arg [-L/lib/../lib64] ==> dir [/lib/../lib64]
+          arg [-L/usr/lib/../lib64] ==> dir [/usr/lib/../lib64]
+          arg [-L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../..] ==> dir [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../..]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_7cdfb.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [-lgcc] ==> lib [gcc]
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--no-as-needed] ==> ignore
+          arg [-lc] ==> lib [c]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--no-as-needed] ==> ignore
+          arg [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtend.o] ==> obj [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtend.o]
+          arg [/lib/../lib64/crtn.o] ==> obj [/lib/../lib64/crtn.o]
+        ignore line: [collect2 version 10.3.0]
+        ignore line: [/usr/bin/ld -plugin /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/liblto_plugin.so -plugin-opt=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cc9IutPK.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_7cdfb /lib/../lib64/crt1.o /lib/../lib64/crti.o /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtbegin.o -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0 -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../.. -v CMakeFiles/cmTC_7cdfb.dir/CMakeCCompilerABI.c.o -lgcc --as-needed -lgcc_s --no-as-needed -lc -lgcc --as-needed -lgcc_s --no-as-needed /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtend.o /lib/../lib64/crtn.o]
+        linker tool for 'C': /usr/bin/ld
+        collapse obj [/lib/../lib64/crt1.o] ==> [/lib64/crt1.o]
+        collapse obj [/lib/../lib64/crti.o] ==> [/lib64/crti.o]
+        collapse obj [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtbegin.o] ==> [/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtbegin.o]
+        collapse obj [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtend.o] ==> [/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtend.o]
+        collapse obj [/lib/../lib64/crtn.o] ==> [/lib64/crtn.o]
+        collapse library dir [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0] ==> [/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib/gcc/x86_64-pc-linux-gnu/10.3.0]
+        collapse library dir [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc] ==> [/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib/gcc]
+        collapse library dir [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../lib64] ==> [/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib64]
+        collapse library dir [/lib/../lib64] ==> [/lib64]
+        collapse library dir [/usr/lib/../lib64] ==> [/usr/lib64]
+        collapse library dir [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../..] ==> [/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib]
+        implicit libs: [gcc;gcc_s;c;gcc;gcc_s]
+        implicit objs: [/lib64/crt1.o;/lib64/crti.o;/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtbegin.o;/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtend.o;/lib64/crtn.o]
+        implicit dirs: [/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib/gcc/x86_64-pc-linux-gnu/10.3.0;/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib/gcc;/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib64;/lib64;/usr/lib64;/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the C compiler's linker: "/usr/bin/ld" "-v"
+      GNU ld version 2.27-44.base.el7_9.1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/home/zwx/CLionProjects/DataAgent-demo/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-vmeM3V"
+      binary: "/home/zwx/CLionProjects/DataAgent-demo/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-vmeM3V"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/zwx/CLionProjects/DataAgent-demo/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-vmeM3V'
+        
+        Run Build Command(s): /home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/ninja/linux/x64/ninja -v cmTC_d7e91
+        [1/2] /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/g++   -fdiagnostics-color=always   -v -o CMakeFiles/cmTC_d7e91.dir/CMakeCXXCompilerABI.cpp.o -c /home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/g++
+        Target: x86_64-pc-linux-gnu
+        Configured with: ./configure CFLAGS='-fstack-protector-strong -Wl,-z,noexecstack -Wl,-z,relro,-z,now' --prefix=/data/autobuild/gcc10.3/gcc --with-gmp=/data/autobuild/gcc10.3/gmp --with-mpfr=/data/autobuild/gcc10.3/mpfr --with-mpc=/data/autobuild/gcc10.3/mpc --with-isl=/data/autobuild/gcc10.3/isl --disable-multilib --enable-languages=c,c++ --without-zstd
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 10.3.0 (GCC) 
+        COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '-v' '-o' 'CMakeFiles/cmTC_d7e91.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64'
+         /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/cc1plus -quiet -v -iprefix /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/ -D_GNU_SOURCE /home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpbase CMakeCXXCompilerABI.cpp -mtune=generic -march=x86-64 -auxbase-strip CMakeFiles/cmTC_d7e91.dir/CMakeCXXCompilerABI.cpp.o -version -fdiagnostics-color=always -o /tmp/ccWNWMHT.s
+        GNU C++14 (GCC) version 10.3.0 (x86_64-pc-linux-gnu)
+        	compiled by GNU C version 10.3.0, GMP version 6.1.0, MPFR version 3.1.4, MPC version 1.0.3, isl version isl-0.18-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../x86_64-pc-linux-gnu/include"
+        ignoring duplicate directory "/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../include/c++/10.3.0"
+        ignoring duplicate directory "/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../include/c++/10.3.0/x86_64-pc-linux-gnu"
+        ignoring duplicate directory "/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../include/c++/10.3.0/backward"
+        ignoring duplicate directory "/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/10.3.0/include"
+        ignoring duplicate directory "/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/10.3.0/include-fixed"
+        ignoring nonexistent directory "/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../x86_64-pc-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../include/c++/10.3.0
+         /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../include/c++/10.3.0/x86_64-pc-linux-gnu
+         /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../include/c++/10.3.0/backward
+         /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/include
+         /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/include-fixed
+         /usr/local/include
+         /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/../../include
+         /usr/include
+        End of search list.
+        GNU C++14 (GCC) version 10.3.0 (x86_64-pc-linux-gnu)
+        	compiled by GNU C version 10.3.0, GMP version 6.1.0, MPFR version 3.1.4, MPC version 1.0.3, isl version isl-0.18-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        Compiler executable checksum: a4830b7b1e3b4f5509acbe59f790f613
+        COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '-v' '-o' 'CMakeFiles/cmTC_d7e91.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64'
+         as -v --64 -o CMakeFiles/cmTC_d7e91.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccWNWMHT.s
+        GNU assembler version 2.27 (x86_64-redhat-linux) using BFD version version 2.27-44.base.el7_9.1
+        COMPILER_PATH=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/
+        LIBRARY_PATH=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '-v' '-o' 'CMakeFiles/cmTC_d7e91.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64'
+        [2/2] : && /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/g++  -v -Wl,-v CMakeFiles/cmTC_d7e91.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_d7e91   && :
+        Using built-in specs.
+        COLLECT_GCC=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/g++
+        COLLECT_LTO_WRAPPER=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/lto-wrapper
+        Target: x86_64-pc-linux-gnu
+        Configured with: ./configure CFLAGS='-fstack-protector-strong -Wl,-z,noexecstack -Wl,-z,relro,-z,now' --prefix=/data/autobuild/gcc10.3/gcc --with-gmp=/data/autobuild/gcc10.3/gmp --with-mpfr=/data/autobuild/gcc10.3/mpfr --with-mpc=/data/autobuild/gcc10.3/mpc --with-isl=/data/autobuild/gcc10.3/isl --disable-multilib --enable-languages=c,c++ --without-zstd
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 10.3.0 (GCC) 
+        COMPILER_PATH=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/
+        LIBRARY_PATH=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_d7e91' '-shared-libgcc' '-mtune=generic' '-march=x86-64'
+         /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/collect2 -plugin /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/liblto_plugin.so -plugin-opt=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cc9Vw96V.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_d7e91 /lib/../lib64/crt1.o /lib/../lib64/crti.o /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtbegin.o -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0 -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../.. -v CMakeFiles/cmTC_d7e91.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtend.o /lib/../lib64/crtn.o
+        collect2 version 10.3.0
+        /usr/bin/ld -plugin /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/liblto_plugin.so -plugin-opt=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cc9Vw96V.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_d7e91 /lib/../lib64/crt1.o /lib/../lib64/crti.o /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtbegin.o -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0 -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../.. -v CMakeFiles/cmTC_d7e91.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtend.o /lib/../lib64/crtn.o
+        GNU ld version 2.27-44.base.el7_9.1
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_d7e91' '-shared-libgcc' '-mtune=generic' '-march=x86-64'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:182 (message)"
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../include/c++/10.3.0]
+          add: [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../include/c++/10.3.0/x86_64-pc-linux-gnu]
+          add: [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../include/c++/10.3.0/backward]
+          add: [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/include]
+          add: [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/include-fixed]
+          add: [/usr/local/include]
+          add: [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/../../include]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../include/c++/10.3.0] ==> [/home/zwx/binarylibs-6/buildtools/gcc/gcc/include/c++/10.3.0]
+        collapse include dir [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../include/c++/10.3.0/x86_64-pc-linux-gnu] ==> [/home/zwx/binarylibs-6/buildtools/gcc/gcc/include/c++/10.3.0/x86_64-pc-linux-gnu]
+        collapse include dir [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../include/c++/10.3.0/backward] ==> [/home/zwx/binarylibs-6/buildtools/gcc/gcc/include/c++/10.3.0/backward]
+        collapse include dir [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/include] ==> [/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib/gcc/x86_64-pc-linux-gnu/10.3.0/include]
+        collapse include dir [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/include-fixed] ==> [/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib/gcc/x86_64-pc-linux-gnu/10.3.0/include-fixed]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/../../include] ==> [/home/zwx/binarylibs-6/buildtools/gcc/gcc/include]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/home/zwx/binarylibs-6/buildtools/gcc/gcc/include/c++/10.3.0;/home/zwx/binarylibs-6/buildtools/gcc/gcc/include/c++/10.3.0/x86_64-pc-linux-gnu;/home/zwx/binarylibs-6/buildtools/gcc/gcc/include/c++/10.3.0/backward;/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib/gcc/x86_64-pc-linux-gnu/10.3.0/include;/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib/gcc/x86_64-pc-linux-gnu/10.3.0/include-fixed;/usr/local/include;/home/zwx/binarylibs-6/buildtools/gcc/gcc/include;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
+        ignore line: [Change Dir: '/home/zwx/CLionProjects/DataAgent-demo/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-vmeM3V']
+        ignore line: []
+        ignore line: [Run Build Command(s): /home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/ninja/linux/x64/ninja -v cmTC_d7e91]
+        ignore line: [[1/2] /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/g++   -fdiagnostics-color=always   -v -o CMakeFiles/cmTC_d7e91.dir/CMakeCXXCompilerABI.cpp.o -c /home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/g++]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ./configure CFLAGS='-fstack-protector-strong -Wl -z noexecstack -Wl -z relro -z now' --prefix=/data/autobuild/gcc10.3/gcc --with-gmp=/data/autobuild/gcc10.3/gmp --with-mpfr=/data/autobuild/gcc10.3/mpfr --with-mpc=/data/autobuild/gcc10.3/mpc --with-isl=/data/autobuild/gcc10.3/isl --disable-multilib --enable-languages=c c++ --without-zstd]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 10.3.0 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '-v' '-o' 'CMakeFiles/cmTC_d7e91.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64']
+        ignore line: [ /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/cc1plus -quiet -v -iprefix /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/ -D_GNU_SOURCE /home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpbase CMakeCXXCompilerABI.cpp -mtune=generic -march=x86-64 -auxbase-strip CMakeFiles/cmTC_d7e91.dir/CMakeCXXCompilerABI.cpp.o -version -fdiagnostics-color=always -o /tmp/ccWNWMHT.s]
+        ignore line: [GNU C++14 (GCC) version 10.3.0 (x86_64-pc-linux-gnu)]
+        ignore line: [	compiled by GNU C version 10.3.0  GMP version 6.1.0  MPFR version 3.1.4  MPC version 1.0.3  isl version isl-0.18-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [ignoring duplicate directory "/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../include/c++/10.3.0"]
+        ignore line: [ignoring duplicate directory "/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../include/c++/10.3.0/x86_64-pc-linux-gnu"]
+        ignore line: [ignoring duplicate directory "/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../include/c++/10.3.0/backward"]
+        ignore line: [ignoring duplicate directory "/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/10.3.0/include"]
+        ignore line: [ignoring duplicate directory "/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/10.3.0/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/../../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../x86_64-pc-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../include/c++/10.3.0]
+        ignore line: [ /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../include/c++/10.3.0/x86_64-pc-linux-gnu]
+        ignore line: [ /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../include/c++/10.3.0/backward]
+        ignore line: [ /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/include]
+        ignore line: [ /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/include-fixed]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/../../include]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [GNU C++14 (GCC) version 10.3.0 (x86_64-pc-linux-gnu)]
+        ignore line: [	compiled by GNU C version 10.3.0  GMP version 6.1.0  MPFR version 3.1.4  MPC version 1.0.3  isl version isl-0.18-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [Compiler executable checksum: a4830b7b1e3b4f5509acbe59f790f613]
+        ignore line: [COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '-v' '-o' 'CMakeFiles/cmTC_d7e91.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_d7e91.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccWNWMHT.s]
+        ignore line: [GNU assembler version 2.27 (x86_64-redhat-linux) using BFD version version 2.27-44.base.el7_9.1]
+        ignore line: [COMPILER_PATH=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/]
+        ignore line: [LIBRARY_PATH=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '-v' '-o' 'CMakeFiles/cmTC_d7e91.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64']
+        ignore line: [[2/2] : && /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/g++  -v -Wl -v CMakeFiles/cmTC_d7e91.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_d7e91   && :]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/g++]
+        ignore line: [COLLECT_LTO_WRAPPER=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/lto-wrapper]
+        ignore line: [Target: x86_64-pc-linux-gnu]
+        ignore line: [Configured with: ./configure CFLAGS='-fstack-protector-strong -Wl -z noexecstack -Wl -z relro -z now' --prefix=/data/autobuild/gcc10.3/gcc --with-gmp=/data/autobuild/gcc10.3/gmp --with-mpfr=/data/autobuild/gcc10.3/mpfr --with-mpc=/data/autobuild/gcc10.3/mpc --with-isl=/data/autobuild/gcc10.3/isl --disable-multilib --enable-languages=c c++ --without-zstd]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 10.3.0 (GCC) ]
+        ignore line: [COMPILER_PATH=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/]
+        ignore line: [LIBRARY_PATH=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_d7e91' '-shared-libgcc' '-mtune=generic' '-march=x86-64']
+        link line: [ /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/collect2 -plugin /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/liblto_plugin.so -plugin-opt=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cc9Vw96V.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_d7e91 /lib/../lib64/crt1.o /lib/../lib64/crti.o /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtbegin.o -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0 -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../.. -v CMakeFiles/cmTC_d7e91.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtend.o /lib/../lib64/crtn.o]
+          arg [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/cc9Vw96V.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_d7e91] ==> ignore
+          arg [/lib/../lib64/crt1.o] ==> obj [/lib/../lib64/crt1.o]
+          arg [/lib/../lib64/crti.o] ==> obj [/lib/../lib64/crti.o]
+          arg [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtbegin.o] ==> obj [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtbegin.o]
+          arg [-L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0] ==> dir [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0]
+          arg [-L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc] ==> dir [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc]
+          arg [-L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../lib64] ==> dir [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../lib64]
+          arg [-L/lib/../lib64] ==> dir [/lib/../lib64]
+          arg [-L/usr/lib/../lib64] ==> dir [/usr/lib/../lib64]
+          arg [-L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../..] ==> dir [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../..]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_d7e91.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtend.o] ==> obj [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtend.o]
+          arg [/lib/../lib64/crtn.o] ==> obj [/lib/../lib64/crtn.o]
+        ignore line: [collect2 version 10.3.0]
+        ignore line: [/usr/bin/ld -plugin /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/liblto_plugin.so -plugin-opt=/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../libexec/gcc/x86_64-pc-linux-gnu/10.3.0/lto-wrapper -plugin-opt=-fresolution=/tmp/cc9Vw96V.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_d7e91 /lib/../lib64/crt1.o /lib/../lib64/crti.o /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtbegin.o -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0 -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../.. -v CMakeFiles/cmTC_d7e91.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtend.o /lib/../lib64/crtn.o]
+        linker tool for 'CXX': /usr/bin/ld
+        collapse obj [/lib/../lib64/crt1.o] ==> [/lib64/crt1.o]
+        collapse obj [/lib/../lib64/crti.o] ==> [/lib64/crti.o]
+        collapse obj [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtbegin.o] ==> [/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtbegin.o]
+        collapse obj [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtend.o] ==> [/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtend.o]
+        collapse obj [/lib/../lib64/crtn.o] ==> [/lib64/crtn.o]
+        collapse library dir [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0] ==> [/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib/gcc/x86_64-pc-linux-gnu/10.3.0]
+        collapse library dir [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc] ==> [/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib/gcc]
+        collapse library dir [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../../../lib64] ==> [/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib64]
+        collapse library dir [/lib/../lib64] ==> [/lib64]
+        collapse library dir [/usr/lib/../lib64] ==> [/usr/lib64]
+        collapse library dir [/home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/../lib/gcc/x86_64-pc-linux-gnu/10.3.0/../../..] ==> [/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib]
+        implicit libs: [stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+        implicit objs: [/lib64/crt1.o;/lib64/crti.o;/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtbegin.o;/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib/gcc/x86_64-pc-linux-gnu/10.3.0/crtend.o;/lib64/crtn.o]
+        implicit dirs: [/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib/gcc/x86_64-pc-linux-gnu/10.3.0;/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib/gcc;/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib64;/lib64;/usr/lib64;/home/zwx/binarylibs-6/buildtools/gcc/gcc/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "/usr/bin/ld" "-v"
+      GNU ld version 2.27-44.base.el7_9.1
+...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CheckCSourceCompiles.cmake:58 (cmake_check_source_compiles)"
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/FindThreads.cmake:97 (CHECK_C_SOURCE_COMPILES)"
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "CMakeLists.txt:40 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "/home/zwx/CLionProjects/DataAgent-demo/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-mTnVvJ"
+      binary: "/home/zwx/CLionProjects/DataAgent-demo/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-mTnVvJ"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/home/zwx/CLionProjects/DataAgent-demo/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-mTnVvJ'
+        
+        Run Build Command(s): /home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/ninja/linux/x64/ninja -v cmTC_663dd
+        [1/2] /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/gcc -DCMAKE_HAVE_LIBC_PTHREAD  -fdiagnostics-color=always -o CMakeFiles/cmTC_663dd.dir/src.c.o -c /home/zwx/CLionProjects/DataAgent-demo/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-mTnVvJ/src.c
+        [2/2] : && /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/gcc   CMakeFiles/cmTC_663dd.dir/src.c.o -o cmTC_663dd   && :
+        FAILED: cmTC_663dd 
+        : && /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/gcc   CMakeFiles/cmTC_663dd.dir/src.c.o -o cmTC_663dd   && :
+        CMakeFiles/cmTC_663dd.dir/src.c.o: In function `main':
+        src.c:(.text+0x2d): undefined reference to `pthread_create'
+        src.c:(.text+0x39): undefined reference to `pthread_detach'
+        src.c:(.text+0x45): undefined reference to `pthread_cancel'
+        src.c:(.text+0x56): undefined reference to `pthread_join'
+        src.c:(.text+0x6a): undefined reference to `pthread_atfork'
+        collect2: error: ld returned 1 exit status
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CheckLibraryExists.cmake:78 (try_compile)"
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/FindThreads.cmake:112 (CHECK_LIBRARY_EXISTS)"
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/FindThreads.cmake:175 (_threads_check_lib)"
+      - "CMakeLists.txt:40 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthreads"
+    directories:
+      source: "/home/zwx/CLionProjects/DataAgent-demo/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-9e9o0O"
+      binary: "/home/zwx/CLionProjects/DataAgent-demo/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-9e9o0O"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREADS_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/zwx/CLionProjects/DataAgent-demo/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-9e9o0O'
+        
+        Run Build Command(s): /home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/ninja/linux/x64/ninja -v cmTC_4926a
+        [1/2] /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/gcc   -DCHECK_FUNCTION_EXISTS=pthread_create -fdiagnostics-color=always -o CMakeFiles/cmTC_4926a.dir/CheckFunctionExists.c.o -c /home/zwx/CLionProjects/DataAgent-demo/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-9e9o0O/CheckFunctionExists.c
+        [2/2] : && /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/gcc -DCHECK_FUNCTION_EXISTS=pthread_create  CMakeFiles/cmTC_4926a.dir/CheckFunctionExists.c.o -o cmTC_4926a  -lpthreads && :
+        FAILED: cmTC_4926a 
+        : && /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/gcc -DCHECK_FUNCTION_EXISTS=pthread_create  CMakeFiles/cmTC_4926a.dir/CheckFunctionExists.c.o -o cmTC_4926a  -lpthreads && :
+        /usr/bin/ld: cannot find -lpthreads
+        collect2: error: ld returned 1 exit status
+        ninja: build stopped: subcommand failed.
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/CheckLibraryExists.cmake:78 (try_compile)"
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/FindThreads.cmake:112 (CHECK_LIBRARY_EXISTS)"
+      - "/home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/cmake/linux/x64/share/cmake-3.31/Modules/FindThreads.cmake:176 (_threads_check_lib)"
+      - "CMakeLists.txt:40 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthread"
+    directories:
+      source: "/home/zwx/CLionProjects/DataAgent-demo/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-YjUULU"
+      binary: "/home/zwx/CLionProjects/DataAgent-demo/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-YjUULU"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREAD_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/zwx/CLionProjects/DataAgent-demo/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-YjUULU'
+        
+        Run Build Command(s): /home/zwx/.cache/JetBrains/RemoteDev/dist/a7e22285efc50_CLion-251.23774.281/bin/ninja/linux/x64/ninja -v cmTC_ad319
+        [1/2] /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/gcc   -DCHECK_FUNCTION_EXISTS=pthread_create -fdiagnostics-color=always -o CMakeFiles/cmTC_ad319.dir/CheckFunctionExists.c.o -c /home/zwx/CLionProjects/DataAgent-demo/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-YjUULU/CheckFunctionExists.c
+        [2/2] : && /home/zwx/binarylibs-6/buildtools/gcc/gcc/bin/gcc -DCHECK_FUNCTION_EXISTS=pthread_create  CMakeFiles/cmTC_ad319.dir/CheckFunctionExists.c.o -o cmTC_ad319  -lpthread && :
+        
+      exitCode: 0
+...
